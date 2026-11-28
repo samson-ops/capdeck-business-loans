@@ -1,4 +1,4 @@
-CapDeck website
+Capdeck website
 ===============
 
 Open index.html in a browser to view the site. To publish it, upload all
