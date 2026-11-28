@@ -369,9 +369,9 @@ class Component extends DCLogic {
     function money(n) { return '$' + Number(n).toLocaleString('en-US'); }
 
     // Sample offers, scaled to the requested amount so the screen reads sensibly for any request.
-    var asked = Math.min(Math.max(Number(s.amount) || 75000, 5000), 2000000);
+    var asked = Math.min(Math.max(Number(s.amount) || 75000, 5000), 500000);
     function sample(o) {
-      var amount = Math.min(2000000, Math.max(5000, Math.round(asked * o.share / 1000) * 1000));
+      var amount = Math.min(500000, Math.max(5000, Math.round(asked * o.share / 1000) * 1000));
       var cost = Math.round(amount * o.rate / 100) * 100;
       var weekly = money(Math.round((amount + cost) / o.weeks)) + ' weekly';
       return {

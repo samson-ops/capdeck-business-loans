@@ -75,8 +75,8 @@ input:focus-visible,select:focus-visible{outline:3px solid #0066FF;outline-offse
 <label for="amount" style="font-size: 15px; font-weight: 600">How much do you need?</label>
 <div style="font-family: 'Outfit', 'Geist', system-ui, sans-serif; font-weight: 600; font-size: 32px; line-height: 1; letter-spacing: -0.02em; color: {{accent}}">{{amountText}}</div>
 </div>
-<input id="amount" name="amount" type="range" min="5000" max="2000000" step="5000" value="{{v.amount}}" aria-valuetext="{{amountText}}" onChange="{{on.amount}}" style="width: 100%; height: 36px; margin: 0; accent-color: {{accent}}; cursor: pointer">
-<div aria-hidden="true" style="display: flex; justify-content: space-between; font-size: 13px; color: #4A5261"><span>$5K</span><span>$2M</span></div>
+<input id="amount" name="amount" type="range" min="5000" max="500000" step="5000" value="{{v.amount}}" aria-valuetext="{{amountText}}" onChange="{{on.amount}}" style="width: 100%; height: 36px; margin: 0; accent-color: {{accent}}; cursor: pointer">
+<div aria-hidden="true" style="display: flex; justify-content: space-between; font-size: 13px; color: #4A5261"><span>$5K</span><span>$500K</span></div>
 </div>
 <div style="display: flex; flex-direction: column; gap: 8px">
 <div id="purpose-label" style="font-size: 15px; font-weight: 600">What will you use it for?</div>
@@ -675,7 +675,7 @@ class Component extends DCLogic {
     try {
       var q = new URLSearchParams(window.location.search), patch = {};
       var a = Number(q.get('amount')), p = q.get('purpose');
-      if (a >= 5000 && a <= 2000000) patch.amount = a;
+      if (a >= 5000 && a <= 500000) patch.amount = a;
       if (p && this.purposeList().some(function (x) { return x.id === p; })) patch.purpose = p;
       if (patch.amount || patch.purpose) { patch.step = 2; this.setState(patch); }
     } catch (e) {}
