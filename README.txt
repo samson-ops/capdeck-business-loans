@@ -13,6 +13,13 @@ Pages
   business-acquisition-loans.html, startup-business-loans.html
                   one page per product, linked from the Funding
                   Solutions menu
+- alternative-financing.html
+                  overview of the seven alternative financing products
+- working-capital.html, merchant-cash-advances.html,
+  revenue-based-financing.html, invoice-factoring.html,
+  asset-based-lending.html, business-debt-consolidation.html,
+  short-term-financing.html
+                  one page per alternative product
 - apply.html      full application: six steps (funding, business, revenue,
                   owner, bank, review and sign), a confirmation, and a
                   reviews section underneath
