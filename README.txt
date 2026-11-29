@@ -20,6 +20,9 @@ Pages
   asset-based-lending.html, business-debt-consolidation.html,
   short-term-financing.html
                   one page per alternative product
+- industries.html  overview of the 16 industries served
+- *-financing.html (16 files, for example restaurant-financing.html)
+                  one page per industry, linked from the Industries menu
 - apply.html      full application: six steps (funding, business, revenue,
                   owner, bank, review and sign), a confirmation, and a
                   reviews section underneath
