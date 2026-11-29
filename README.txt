@@ -23,6 +23,11 @@ Pages
 - industries.html  overview of the 16 industries served
 - *-financing.html (16 files, for example restaurant-financing.html)
                   one page per industry, linked from the Industries menu
+- Resources: business-loan-calculator.html, funding-eligibility.html,
+  business-funding-guide.html, business-insights.html, faq.html,
+  business-financing-glossary.html
+- About: about.html, why-capdeck.html, meet-our-team.html,
+  become-a-partner.html, careers.html, contact.html
 - apply.html      full application: six steps (funding, business, revenue,
                   owner, bank, review and sign), a confirmation, and a
                   reviews section underneath
@@ -56,7 +61,8 @@ is done.
 Before going live
 - Replace every item in [SQUARE BRACKETS] with your real text.
 - Add your consent and credit-check wording on the last application step.
-- Footer and some menu links are placeholders (#about, #privacy and so on).
+- The privacy policy, terms of use and security pages do not exist yet;
+  their footer links are placeholders.
 - Fonts load from Google Fonts, so they need an internet connection.
 - To change the blue on the homepage, edit --accent near the top of
   index.html.
