@@ -7,8 +7,12 @@ the files and the assets folder to any web host.
 Pages
 - index.html      homepage
 - traditional-financing.html
-                  the seven traditional financing products, linked from
-                  the Funding Solutions menu
+                  overview of the seven traditional financing products
+- term-loans.html, lines-of-credit.html, sba-loans.html,
+  equipment-financing.html, commercial-real-estate-loans.html,
+  business-acquisition-loans.html, startup-business-loans.html
+                  one page per product, linked from the Funding
+                  Solutions menu
 - apply.html      full application: six steps (funding, business, revenue,
                   owner, bank, review and sign), a confirmation, and a
                   reviews section underneath
